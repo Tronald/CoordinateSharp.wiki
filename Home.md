@@ -1,4 +1,4 @@
-Welcome to the CoordinateSharp!
+Welcome to CoordinateSharp!
 
 This library was originally created to assist with flight planning. Many services format lat/longs in different ways and this library is intended to quickly convert format strings for a faster, more convenient experience. 
 
